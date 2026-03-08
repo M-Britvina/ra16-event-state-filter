@@ -1,0 +1,19 @@
+.toolbar {
+    display: flex;
+    margin: 10px;
+}
+
+.filter {
+    padding: 10px;
+    border: 3px solid gray;
+    margin: 5px;
+    color: gray;
+}
+
+.selected-filter {
+    padding: 10px;
+    border: 3px solid gray;
+    margin: 5px;
+    color: white;
+    background-color: gray;
+}
